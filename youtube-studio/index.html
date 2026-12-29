@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Voice Automation</title>
+  <title>Conch Pearl</title>
+  <link rel="icon" type="image/png" href="logo.png">
   <style>
     :root { color-scheme: light dark; --fg: #1f2933; --muted: #5b6672; --bg: #ffffff; --card: #f4f6f8; --accent: #c2410c; }
     @media (prefers-color-scheme: dark) { :root { --fg: #e6e9ec; --muted: #a9b4bf; --bg: #12161a; --card: #1b2128; --accent: #fb923c; } }
@@ -11,6 +12,9 @@
     body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--fg); background: var(--bg); line-height: 1.6; }
     main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
     .badge { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    .head { display: flex; align-items: center; gap: 18px; margin-bottom: 12px; }
+    .head img { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+    .head h1 { margin: 0; }
     h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 14px; }
     p.lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 30px; }
     section { background: var(--card); border-radius: 14px; padding: 22px 24px; margin: 18px 0; }
@@ -27,7 +31,10 @@
 <body>
   <main>
     <div class="badge">Personal automation tool</div>
-    <h1>AI Voice Automation</h1>
+    <div class="head">
+      <img src="logo.png" alt="Conch Pearl logo">
+      <h1>Conch Pearl</h1>
+    </div>
     <p class="lead">
       A personal tool that turns business documents such as IPO prospectuses and company reports
       into narrated, slide-based videos and publishes them to the owner's own YouTube channel on a schedule.

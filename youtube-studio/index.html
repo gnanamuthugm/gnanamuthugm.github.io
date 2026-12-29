@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Voice Automation</title>
+  <style>
+    :root { color-scheme: light dark; --fg: #1f2933; --muted: #5b6672; --bg: #ffffff; --card: #f4f6f8; --accent: #c2410c; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #e6e9ec; --muted: #a9b4bf; --bg: #12161a; --card: #1b2128; --accent: #fb923c; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--fg); background: var(--bg); line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+    .badge { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 14px; }
+    p.lead { font-size: 1.12rem; color: var(--muted); margin: 0 0 30px; }
+    section { background: var(--card); border-radius: 14px; padding: 22px 24px; margin: 18px 0; }
+    h2 { font-size: 1.08rem; margin: 0 0 8px; }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin: 4px 0; }
+    a { color: var(--accent); }
+    footer { margin-top: 34px; font-size: 0.92rem; color: var(--muted); }
+    nav a { margin-right: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">Personal automation tool</div>
+    <h1>AI Voice Automation</h1>
+    <p class="lead">
+      A personal tool that turns business documents such as IPO prospectuses and company reports
+      into narrated, slide-based videos and publishes them to the owner's own YouTube channel on a schedule.
+    </p>
+
+    <section>
+      <h2>What it does</h2>
+      <ul>
+        <li>Extracts and analyses an uploaded document into a structured video script.</li>
+        <li>Generates slides, narration with the owner's saved voice profile, and a thumbnail.</li>
+        <li>Uploads the finished video to the owner's YouTube channel with a title, description, tags and privacy setting chosen by the owner.</li>
+        <li>For IPO content, can schedule a series of Shorts and videos around the issue opening, closing and listing dates.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How it is used</h2>
+      <p>
+        The app is operated by its owner for the owner's own channel. Sign-in uses a Google Account
+        with YouTube Data API access (scopes <code>youtube.upload</code> and <code>youtube.force-ssl</code>).
+        No other users' accounts or data are accessed.
+      </p>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+      <nav>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </section>
+
+    <footer>
+      Contact: <a href="mailto:conchpearl1418@gmail.com">conchpearl1418@gmail.com</a>
+      &nbsp;·&nbsp; Last updated: 29 December 2026
+    </footer>
+  </main>
+</body>
+</html>
